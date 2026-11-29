@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/
+uploads/
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+.DS_Store
+*.pdf
